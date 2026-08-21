@@ -1,0 +1,6 @@
+{
+  "name": "RewardBD",
+  "description": "Reward & Earn platform for Bangladesh users with Watch & Earn, Daily Check-in, Tasks, Referrals, and bKash/Nagad withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
